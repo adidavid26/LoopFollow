@@ -15,7 +15,8 @@ jobs:
   identifiers:
     name: Add Identifiers
     needs: validate
-    runs-on: xcode-27
+    # runs-on: xcode-27
+    runs-on: macos-15
     steps:
       # Checks-out the repo
       - name: Checkout Repo
